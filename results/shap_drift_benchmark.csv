@@ -1,0 +1,6 @@
+Imputation Model,Attribution Rank Correlation (rho),Attribution Drift (Delta)
+Mean Fill,0.0423,1.0
+KNN (K=5),0.9858,0.1617
+MICE (BayesianRidge),0.9834,0.1449
+MLP Autoencoder,0.8884,0.6051
+Proposed SN-VEM-FCMKNN,0.9905,0.1512
